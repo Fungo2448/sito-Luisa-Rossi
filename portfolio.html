@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Luisa Rossi Wedding Planner</title>
+  <meta name="description" content="Scopri le storie d'amore che ho avuto l'onore di accompagnare: matrimoni al Lago di Como, a Palermo e in Trentino Alto Adige.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav scrolled" id="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-name">Luisa Rossi</span>
+      <span class="nav-logo-sub">Wedding Planner</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="about.html">Chi sono</a></li>
+      <li><a href="prezzi.html">Pacchetti</a></li>
+      <li><a href="index.html#contatti">Contatti</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="page-header-inner">
+      <div class="page-header-script">Portfolio</div>
+      <div class="page-header-subtitle">Le storie d'amore che ho avuto l'onore di narrare</div>
+    </div>
+  </header>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio-section">
+    <div class="container">
+
+      <!-- Filters -->
+      <div class="portfolio-filters fade-up">
+        <button class="filter-btn active" data-filter="all">Tutti</button>
+        <button class="filter-btn" data-filter="como">Lago di Como</button>
+        <button class="filter-btn" data-filter="palermo">Palermo</button>
+        <button class="filter-btn" data-filter="trentino">Trentino</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="portfolio-grid">
+
+        <div class="portfolio-item" data-location="como">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Chiara & Lorenzo</div>
+            <div class="p-overlay-loc">Lago di Como</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="palermo">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Sofia & Marco</div>
+            <div class="p-overlay-loc">Palermo</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="trentino">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Elena & Luca</div>
+            <div class="p-overlay-loc">Trentino</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="palermo">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Valentina & Giuseppe</div>
+            <div class="p-overlay-loc">Palermo</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="como">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Marta & Filippo</div>
+            <div class="p-overlay-loc">Lago di Como</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="trentino">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Anna & Roberto</div>
+            <div class="p-overlay-loc">Trentino</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="como">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Francesca & Paolo</div>
+            <div class="p-overlay-loc">Lago di Como</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="trentino">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Laura & Matteo</div>
+            <div class="p-overlay-loc">Trentino</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="palermo">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Giulia & Salvatore</div>
+            <div class="p-overlay-loc">Palermo</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="como">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Isabella & Andrea</div>
+            <div class="p-overlay-loc">Lago di Como</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="palermo">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Serena & Antonio</div>
+            <div class="p-overlay-loc">Palermo</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-location="trentino">
+          <div class="p-img"></div>
+          <div class="p-overlay">
+            <div class="p-overlay-couple">Silvia & Davide</div>
+            <div class="p-overlay-loc">Trentino</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-ring"></div>
+    <div class="cta-ring"></div>
+    <div class="cta-ring"></div>
+    <div class="container">
+      <div class="cta-inner fade-up">
+        <div class="cta-script">La prossima storia<br>è la tua</div>
+        <p class="cta-subtitle">Ogni coppia merita un matrimonio unico.<br>Parliamo del vostro.</p>
+        <a href="prezzi.html" class="btn-primary">Vedi i pacchetti</a>
+        <p class="cta-email">oppure scrivi a <a href="mailto:info@luisarossiwedding.it">info@luisarossiwedding.it</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Luisa Rossi</div>
+          <div class="footer-brand-tagline">Wedding Planner</div>
+          <p class="footer-desc">Trasformo il giorno più bello della tua vita in un ricordo eterno. Con cuore, dedizione e tanta luce.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Pagine</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">Chi sono</a></li>
+            <li><a href="prezzi.html">Pacchetti</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contatti</div>
+          <p class="footer-contact-line">info@luisarossiwedding.it</p>
+          <p class="footer-contact-line">+39 320 000 0000</p>
+          <p class="footer-contact-line" style="margin-top:16px;">Lago di Como · Palermo<br>Trentino Alto Adige</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Luisa Rossi — Wedding Planner. Tutti i diritti riservati.</span>
+        <div class="footer-social">
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
