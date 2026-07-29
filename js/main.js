@@ -54,48 +54,50 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
-  // ── Testimonial carousel ───────────────────────────
-  const testimonials = [
-    {
-      text: "Luisa ha trasformato il giorno del nostro matrimonio in qualcosa di magico. Ogni dettaglio era perfetto, ogni emozione catturata con cura infinita. Non avremmo potuto scegliere di meglio.",
-      author: "Sofia & Marco — Lago di Como"
-    },
-    {
-      text: "La sua energia solare e la sua dedizione ci hanno fatto sentire speciali fin dal primo incontro. Il nostro matrimonio a Palermo è stato esattamente come lo sognavamo, e anche di più.",
-      author: "Giulia & Andrea — Palermo"
-    },
-    {
-      text: "Professionale, creativa e con un cuore enorme. Luisa capisce le emozioni delle persone e sa come trasformarle in ricordi indimenticabili tra le montagne del Trentino.",
-      author: "Elena & Luca — Trentino Alto Adige"
-    }
+  // ── Letter-timeline testimonial carousel ──────────
+  const tlQuotes = [
+    { t: "Ogni dettaglio era curato alla perfezione. Ci hai accompagnato con una delicatezza e professionalità che non avremmo potuto sognare di meglio. Una vera magia sul Lago di Como.", a: "Chiara & Lorenzo — Lago di Como, 2021" },
+    { t: "Hai trasformato il giorno del nostro matrimonio in qualcosa di magico. Ogni emozione catturata con cura infinita. Non avremmo potuto scegliere di meglio.", a: "Sofia & Marco — Palermo, 2022" },
+    { t: "La tua energia solare e la tua dedizione ci hanno fatto sentire speciali fin dal primo incontro. Il nostro matrimonio a Palermo è stato esattamente come lo sognavamo, e anche di più.", a: "Giulia & Andrea — Palermo, 2023" },
+    { t: "Professionale, creativa e con un cuore enorme. Capisci le emozioni delle persone e sai come trasformarle in ricordi indimenticabili tra le montagne del Trentino.", a: "Elena & Luca — Trentino, 2024" }
   ];
 
-  let current = 0;
-  const textEl   = document.querySelector('.testimonial-text');
-  const authorEl = document.querySelector('.testimonial-author');
-  const dots     = document.querySelectorAll('.t-dot');
+  const tlCards  = document.querySelectorAll('.tl-card');
+  const tlYears  = document.querySelectorAll('.tl-year');
+  const tlText   = document.getElementById('tlQuoteText');
+  const tlAuthor = document.getElementById('tlQuoteAuthor');
+  let tlCurrent  = 0;
+  let tlTimer;
 
-  function showTestimonial(idx) {
-    if (!textEl) return;
-    textEl.style.opacity = '0';
-    authorEl.style.opacity = '0';
-    setTimeout(() => {
-      textEl.textContent   = testimonials[idx].text;
-      authorEl.textContent = testimonials[idx].author;
-      textEl.style.opacity = '1';
-      authorEl.style.opacity = '1';
-    }, 350);
-    dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+  function tlPick(i, byUser) {
+    tlCurrent = i;
+    tlCards.forEach((c, j) => c.classList.toggle('active', i === j));
+    tlYears.forEach((y, j) => y.classList.toggle('active', i === j));
+    if (tlText) {
+      tlText.style.opacity = '0';
+      tlText.style.transform = 'translateY(8px)';
+      tlAuthor.style.opacity = '0';
+      setTimeout(() => {
+        tlText.textContent = tlQuotes[i].t;
+        tlAuthor.textContent = tlQuotes[i].a;
+        tlText.style.opacity = '1';
+        tlText.style.transform = 'translateY(0)';
+        tlAuthor.style.opacity = '1';
+      }, 300);
+    }
+    if (byUser) { clearInterval(tlTimer); tlTimer = setInterval(tlAdvance, 4500); }
   }
 
-  dots.forEach((dot, i) => {
-    dot.addEventListener('click', () => { current = i; showTestimonial(i); });
-  });
+  function tlAdvance() { tlPick((tlCurrent + 1) % tlQuotes.length, false); }
 
-  const testimonialInterval = setInterval(() => {
-    current = (current + 1) % testimonials.length;
-    showTestimonial(current);
-  }, 5000);
+  window.tlPick = (i) => tlPick(i, true);
+
+  if (tlCards.length) {
+    tlPick(0, false);
+    tlTimer = setInterval(tlAdvance, 4500);
+    document.querySelector('.tl-stage')?.addEventListener('mouseenter', () => clearInterval(tlTimer));
+    document.querySelector('.tl-stage')?.addEventListener('mouseleave', () => { tlTimer = setInterval(tlAdvance, 4500); });
+  }
 
   // ── Portfolio filter ───────────────────────────────
   const filterBtns  = document.querySelectorAll('.filter-btn');
