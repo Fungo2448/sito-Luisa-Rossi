@@ -71,7 +71,7 @@
         <div class="intro-content fade-up delay-2">
           <span class="section-label">Chi sono</span>
           <blockquote class="intro-quote">
-            "Ogni matrimonio è unico come la coppia che lo vive."
+            “Ogni matrimonio è unico come la coppia che lo vive.”
           </blockquote>
           <div class="section-ornament">
             <div class="section-ornament-line"></div>
@@ -241,19 +241,142 @@
 
   <!-- TESTIMONIALS -->
   <section class="testimonials-section">
-    <div class="container">
-      <div class="testimonials-inner">
-        <span class="testimonial-label">Le coppie dicono di me</span>
-        <span class="testimonial-quote-mark">"</span>
-        <p class="testimonial-text">Luisa ha trasformato il giorno del nostro matrimonio in qualcosa di magico. Ogni dettaglio era perfetto, ogni emozione catturata con cura infinita. Non avremmo potuto scegliere di meglio.</p>
-        <div class="testimonial-author">Sofia & Marco — Lago di Como</div>
-        <div class="testimonial-dots">
-          <button class="t-dot active" aria-label="Testimonianza 1"></button>
-          <button class="t-dot" aria-label="Testimonianza 2"></button>
-          <button class="t-dot" aria-label="Testimonianza 3"></button>
+
+    <!-- shared SVG border for letter cards -->
+    <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+      <defs>
+        <symbol id="tl-border-sym" viewBox="0 0 210 310" preserveAspectRatio="none">
+          <path d="M21,7 C17,29 25,54 19,79 C13,104 21,127 17,154 C13,179 19,204 15,229 C11,254 17,277 19,309" fill="none" stroke="#7B3B2A" stroke-width="1.4" opacity="0.7"/>
+          <path d="M21,7 C49,3 79,9 109,5 C139,1 169,7 199,4" fill="none" stroke="#7B3B2A" stroke-width="1.4" opacity="0.7"/>
+          <path d="M19,39 C29,33 37,27 33,19" fill="none" stroke="#4A6B2A" stroke-width="1" opacity="0.75"/>
+          <path d="M18,67 C9,59 7,49 13,43" fill="none" stroke="#4A6B2A" stroke-width="1" opacity="0.75"/>
+          <path d="M18,94 C29,89 37,83 41,75" fill="none" stroke="#8B2635" stroke-width="1" opacity="0.7"/>
+          <path d="M17,121 C9,114 5,105 9,97" fill="none" stroke="#4A6B2A" stroke-width="1" opacity="0.75"/>
+          <path d="M16,149 C27,144 35,137 37,129" fill="none" stroke="#7B3B2A" stroke-width="1" opacity="0.65"/>
+          <path d="M16,177 C7,169 4,160 8,152" fill="none" stroke="#4A6B2A" stroke-width="1" opacity="0.75"/>
+          <path d="M15,205 C25,199 33,192 35,184" fill="none" stroke="#8B2635" stroke-width="1" opacity="0.7"/>
+          <path d="M54,6 C51,17 45,23 39,19" fill="none" stroke="#4A6B2A" stroke-width="1" opacity="0.75"/>
+          <path d="M84,5 C87,15 93,19 97,13" fill="none" stroke="#8B2635" stroke-width="1" opacity="0.7"/>
+          <path d="M119,5 C117,15 111,21 107,16" fill="none" stroke="#4A6B2A" stroke-width="1" opacity="0.75"/>
+          <path d="M154,5 C157,15 163,19 167,13" fill="none" stroke="#7B3B2A" stroke-width="1" opacity="0.65"/>
+          <circle cx="21" cy="7" r="7" fill="none" stroke="#C4A46B" stroke-width=".7" opacity="0.5"/>
+          <circle cx="21" cy="7" r="4" fill="#8B2635" opacity="0.75"/>
+          <circle cx="21" cy="7" r="2" fill="#C4A46B" opacity="0.9"/>
+          <circle cx="33" cy="19" r="3" fill="#4A6B2A" opacity="0.7"/>
+          <circle cx="33" cy="19" r="1.5" fill="#E8D5A8" opacity="0.85"/>
+          <circle cx="13" cy="43" r="3" fill="#1E3A7B" opacity="0.65"/>
+          <circle cx="13" cy="43" r="1.5" fill="#E8D5A8" opacity="0.85"/>
+          <circle cx="41" cy="75" r="3.5" fill="#8B2635" opacity="0.7"/>
+          <circle cx="41" cy="75" r="1.5" fill="#C4A46B" opacity="0.9"/>
+          <circle cx="9" cy="97" r="3" fill="#4A6B2A" opacity="0.7"/>
+          <circle cx="37" cy="129" r="3" fill="#7B3B2A" opacity="0.65"/>
+          <circle cx="37" cy="129" r="1.5" fill="#E8D5A8" opacity="0.8"/>
+          <circle cx="8" cy="152" r="3" fill="#8B2635" opacity="0.7"/>
+          <circle cx="35" cy="184" r="3" fill="#1E3A7B" opacity="0.65"/>
+          <circle cx="35" cy="184" r="1.5" fill="#E8D5A8" opacity="0.85"/>
+          <circle cx="39" cy="19" r="3" fill="#8B2635" opacity="0.7"/>
+          <circle cx="97" cy="13" r="3.5" fill="#4A6B2A" opacity="0.7"/>
+          <circle cx="97" cy="13" r="1.5" fill="#E8D5A8" opacity="0.85"/>
+          <circle cx="107" cy="16" r="3" fill="#8B2635" opacity="0.7"/>
+          <circle cx="167" cy="13" r="3" fill="#C4A46B" opacity="0.8"/>
+          <ellipse cx="25" cy="31" rx="5" ry="2.5" fill="#4A6B2A" opacity="0.55" transform="rotate(-40 25 31)"/>
+          <ellipse cx="15" cy="81" rx="4" ry="2" fill="#4A6B2A" opacity="0.55" transform="rotate(30 15 81)"/>
+          <ellipse cx="22" cy="136" rx="4" ry="2" fill="#4A6B2A" opacity="0.5" transform="rotate(-25 22 136)"/>
+          <ellipse cx="64" cy="3" rx="4" ry="2" fill="#4A6B2A" opacity="0.55" transform="rotate(10 64 3)"/>
+          <ellipse cx="144" cy="4" rx="4" ry="2" fill="#4A6B2A" opacity="0.5" transform="rotate(-15 144 4)"/>
+          <circle cx="19" cy="54" r="1.5" fill="#C4A46B" opacity="0.6"/>
+          <circle cx="18" cy="109" r="1.5" fill="#C4A46B" opacity="0.6"/>
+          <circle cx="17" cy="162" r="1.5" fill="#C4A46B" opacity="0.6"/>
+          <circle cx="69" cy="5" r="1.5" fill="#C4A46B" opacity="0.6"/>
+          <circle cx="134" cy="5" r="1.5" fill="#C4A46B" opacity="0.6"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <span class="section-label tl-label">Le coppie dicono di me</span>
+    <div class="section-script tl-title">Lettere nel tempo</div>
+    <div class="section-ornament tl-orn">
+      <div class="section-ornament-line"></div>
+      <div class="section-ornament-diamond"></div>
+      <div class="section-ornament-line"></div>
+    </div>
+
+    <div class="tl-stage">
+      <div class="tl-card-row" id="tlCardRow">
+
+        <div class="tl-card active" onclick="tlPick(0)">
+          <svg class="tl-border" aria-hidden="true"><use href="#tl-border-sym"/></svg>
+          <div class="tl-inner">
+            <div class="tl-head">
+              <div class="tl-greeting">Cara Luisa,</div>
+              <div><div class="tl-date">Giugno 2021</div><div class="tl-place">Lago di Como</div></div>
+            </div>
+            <p class="tl-body">Ogni dettaglio era curato alla perfezione. Ci hai accompagnato con una delicatezza che non avremmo potuto sognare di meglio.</p>
+            <div class="tl-sig"><div class="tl-name">Chiara & Lorenzo</div><div class="tl-seal">L</div></div>
+          </div>
         </div>
+
+        <div class="tl-card" onclick="tlPick(1)">
+          <svg class="tl-border" aria-hidden="true"><use href="#tl-border-sym"/></svg>
+          <div class="tl-inner">
+            <div class="tl-head">
+              <div class="tl-greeting">Cara Luisa,</div>
+              <div><div class="tl-date">Settembre 2022</div><div class="tl-place">Palermo</div></div>
+            </div>
+            <p class="tl-body">Hai trasformato il giorno del nostro matrimonio in qualcosa di magico. Ogni emozione catturata con cura infinita.</p>
+            <div class="tl-sig"><div class="tl-name">Sofia & Marco</div><div class="tl-seal">L</div></div>
+          </div>
+        </div>
+
+        <div class="tl-card" onclick="tlPick(2)">
+          <svg class="tl-border" aria-hidden="true"><use href="#tl-border-sym"/></svg>
+          <div class="tl-inner">
+            <div class="tl-head">
+              <div class="tl-greeting">Cara Luisa,</div>
+              <div><div class="tl-date">Luglio 2023</div><div class="tl-place">Palermo</div></div>
+            </div>
+            <p class="tl-body">La tua energia solare ci ha fatto sentire speciali dal primo incontro. Il matrimonio era esattamente come lo sognavamo.</p>
+            <div class="tl-sig"><div class="tl-name">Giulia & Andrea</div><div class="tl-seal">L</div></div>
+          </div>
+        </div>
+
+        <div class="tl-card" onclick="tlPick(3)">
+          <svg class="tl-border" aria-hidden="true"><use href="#tl-border-sym"/></svg>
+          <div class="tl-inner">
+            <div class="tl-head">
+              <div class="tl-greeting">Cara Luisa,</div>
+              <div><div class="tl-date">Agosto 2024</div><div class="tl-place">Trentino</div></div>
+            </div>
+            <p class="tl-body">Professionale, creativa e con un cuore enorme. Sai come trasformare le emozioni in ricordi indimenticabili.</p>
+            <div class="tl-sig"><div class="tl-name">Elena & Luca</div><div class="tl-seal">L</div></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="tl-year-row" id="tlYearRow">
+        <div class="tl-year active">2021</div>
+        <div class="tl-year">2022</div>
+        <div class="tl-year">2023</div>
+        <div class="tl-year">2024</div>
       </div>
     </div>
+
+    <div class="tl-quote">
+      <div class="section-ornament tl-quote-orn">
+        <div class="section-ornament-line"></div>
+        <div class="section-ornament-diamond"></div>
+        <div class="section-ornament-line"></div>
+      </div>
+      <p class="tl-quote-text" id="tlQuoteText">Ogni dettaglio era curato alla perfezione. Ci hai accompagnato con una delicatezza e professionalità che non avremmo potuto sognare di meglio. Una vera magia sul Lago di Como.</p>
+      <div class="section-ornament tl-quote-orn">
+        <div class="section-ornament-line"></div>
+        <div class="section-ornament-diamond"></div>
+        <div class="section-ornament-line"></div>
+      </div>
+      <div class="tl-quote-author" id="tlQuoteAuthor">Chiara & Lorenzo — Lago di Como, 2021</div>
+    </div>
+
   </section>
 
   <!-- CTA -->
